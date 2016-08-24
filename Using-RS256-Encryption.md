@@ -10,13 +10,9 @@ This article gives a practical example of using RS256 encryption to create and p
 - If you're decrypting an existing, serialized token, you'll need a public key.
 - You'll need both if you intend to process tokens in both directions.
 
-For the purposes of this article, I'll give an example of generating a simple key pair using open SSL.
+For the purposes of this article, I'm using the key pair found on the [Sample Key Pair](https://github.com/emarref/jwt/wiki/Sample-Key-Pair) article. You should use your own key pair outside of these examples.
 
-```bash
-openssl req -x509 -sha256 -nodes -days 730 -newkey rsa:2048 -keyout private.key -out public.crt
-```
-
-This command will generate two files in the current directory; `private.key` and `public.crt`. The rest of these examples will reference these keys. However, you should use your own keys outside of this example.
+See that article for an example of creating your own key pair.
 
 ## Encryption
 
