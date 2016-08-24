@@ -62,3 +62,13 @@ wd9M1PmG/PCZvTritx64Q3Hp8/kJyBnFzfIBGwGv+4SpF1XQcaPZeBtsaBVksxmJ
 lW26zyteFqF6F7Su+IVT5u3tR0EtSBfcFd8=
 -----END CERTIFICATE-----
 ```
+
+## Create Your Own
+
+To create your own key pair, use the following openssl command.
+
+```bash
+openssl req -x509 -sha256 -nodes -days 730 -newkey rsa:2048 -keyout private.key -out public.crt
+```
+
+This command will generate two files in the current directory; `private.key` and `public.crt`.
