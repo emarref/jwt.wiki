@@ -40,6 +40,8 @@ $jwt = new \Emarref\Jwt\Jwt();
 // Serializing the token will encrypt its contents
 //
 $serializedToken = $jwt->serialize($token, $encryption);
+
+// $serializedToken contains the encrypted token as a string.
 ```
 
 ## Decryption
