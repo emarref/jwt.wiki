@@ -1,6 +1,6 @@
 An example key pair used in the wiki articles.
 
-| ⚠️ Do not use these certificates outside of the examples. They are obviously not secure.
+> ⚠️ Do not use these certificates outside of the examples. They are obviously not secure.
 
 ## Private Key
 
